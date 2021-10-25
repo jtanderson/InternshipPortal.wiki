@@ -1,4 +1,4 @@
-1. Make sure Docker is install and configured properly on local machine
+1. Make sure ```docker``` & ```docker-compose``` are installed and configured properly on local machine
 2. Pull down branch
 3. ```docker-compose build```
 4. ```docker-compose up```
